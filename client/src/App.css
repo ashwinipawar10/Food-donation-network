@@ -1,0 +1,1032 @@
+/* App.css */
+
+/* General Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f3f4f6;
+  color: #333;
+}
+
+.home-container {
+  height: 100vh;
+  background: linear-gradient(to bottom, #002d00, #004d00);
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.green {
+  color: #00ff00;
+}
+
+.white {
+  color: white;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: left;
+  padding: 100px 100px;
+  max-width: 600px;
+}
+
+.hero .dash {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.hero .subheading {
+  font-size: 20px;
+  margin: 0;
+  color: #d0d0d0;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 10px 0;
+  font-weight: 700;
+  color: white;
+}
+
+.hero-title {
+  font-size: 90px;
+  color: #00cc00;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-buttons button {
+  padding: 15px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 3px;
+}
+
+.hero-buttons button:hover {
+  background: white;
+  color: green;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 10px 20px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo .green {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.logo .white {
+  color: white;
+  font-weight: bold;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #4CAF50;
+}
+
+/* Profile dropdown */
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 50%;
+  color: #333;
+  font-size: 24px;
+  border: 2px solid #ccc;
+}
+
+.default-icon {
+  font-size: 24px;
+}
+
+.profile-header .profile-image {
+  font-size: 70px;
+  color: #444;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: white;
+  color: #000;
+  padding: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  width: 220px;
+  z-index: 1000;
+  font-family: sans-serif;
+}
+
+.profile-close {
+  text-align: right;
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.profile-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #ddd;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.profile-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-item strong {
+  color: #444;
+  font-weight: 600;
+}
+
+.profile-item span {
+  color: #000;
+  margin-left: 2px;
+}
+
+.profile-dropdown button {
+  margin-top: 12px;
+  padding: 8px 10px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.profile-dropdown button:hover {
+  background-color: #d32f2f;
+}
+
+
+
+/* Responsive hamburger menu */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #222;
+    width: 100%;
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a,
+  .profile-dropdown {
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.logout-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+}
+.profile-info {
+  margin-right: 10px;
+  color: white;
+}
+
+.user-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  z-index: 10;
+  width: 200px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+}
+
+.dropdown-menu p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.dropdown-menu button {
+  margin-top: 10px;
+  width: 100%;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 50%;
+  color: #333;
+  font-size: 24px;
+  border: 2px solid #ccc;
+}
+
+.default-icon {
+  font-size: 24px;
+}
+
+
+.profile-icon:hover {
+  background-color: #555;
+}
+
+.profile-wrapper {
+  position: relative;
+  margin-left: 10px;
+}
+
+.profile-header .profile-image {
+  font-size: 70px;
+  color: #444;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: white;
+  color: #000;
+  padding: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  width: 220px;
+  z-index: 1000;
+  font-family: sans-serif;
+}
+
+.profile-close {
+  text-align: right;
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.profile-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #ddd;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.profile-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-item strong {
+  color: #444;
+  font-weight: 600;
+}
+
+.profile-item span {
+  color: #000;
+  margin-left: 2px;
+}
+
+.profile-dropdown button {
+  margin-top: 12px;
+  padding: 8px 10px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.profile-dropdown button:hover {
+  background-color: #d32f2f;
+}
+
+
+/* Auth Forms (Login/Register) */
+.auth-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4CAF50;
+}
+
+.auth-container input,
+.auth-container select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-container button:hover {
+  background-color: #45a049;
+}
+
+/* Dashboard */
+.dashboard-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.dashboard-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.donation-card {
+  border: 1px solid #ddd;
+  padding: 15px 20px;
+  border-left: 5px solid #4CAF50;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.donation-card:hover {
+  transform: scale(1.01);
+}
+
+.donation-card p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.donation-card button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.donation-card button:hover {
+  background-color: #45a049;
+}
+
+/* Form Elements */
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3498db;
+}
+
+/* About page styles */
+.page-container {
+  padding: 4rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.page-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #2e7d32; /* A nice green for headings */
+}
+
+.page-container p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* src/pages/WhyDonate.css */
+
+.why-donate-section {
+  padding: 40px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.why-donate-card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #f7f7f7;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.why-donate-card h2 {
+  color: #4CAF50;
+  margin-bottom: 20px;
+}
+
+.donate-text {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.donate-button {
+  padding: 12px 25px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.donate-button:hover {
+  background-color: #45a049;
+}
+
+.dash {
+  color: #4CAF50;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+
+/* src/pages/VisionMission.css */
+
+.vision-section{
+  background-color: #006400;
+  color: white;
+  padding: 80px 20px;
+}
+
+.mission-section{
+  background-color: white;
+  color: #006400;
+  padding: 80px 20px;
+}
+
+.vision-content,
+.mission-content {
+  display: flex;
+  max-width: 1100px;
+  margin: auto;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.vision-image img,
+.mission-image img {
+  width: 260px;
+  border-radius: 8px;
+}
+
+.vision-text h2,
+.mission-text h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.vision-text p,
+.mission-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.vision-text ul,
+.mission-text ul {
+  list-style: none;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.vision-text ul li::before,
+.mission-text ul li::before {
+  content: "- ";
+  font-weight: bold;
+}
+
+/* src/pages/Services.css */
+
+.services-section {
+  background-color: #f7f7f7;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.services-subtitle {
+  color: green;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.services-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #000;
+}
+
+.services-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.service-card {
+  flex: 1 1 calc(25% - 30px);
+  min-width: 220px;
+  background: none;
+}
+
+.service-icon {
+  background-color: #00b300;
+  color: white;
+  font-size: 32px;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-card h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .services-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    max-width: 400px;
+  }
+}
+
+/* src/pages/Contact.css */
+
+.contact-section {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #333, #222);
+  color: #fff;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #fff;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-box {
+  border: 1px solid #ccc;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background-color: #2a2a2a;
+  color: #ccc;
+  text-align: left;
+}
+
+.contact-box .icon {
+  color: limegreen;
+  font-size: 24px;
+  margin-top: 5px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #2a2a2a;
+  padding: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #ccc;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #00b300;
+  border-color: #00b300;
+}
+
+/* src/pages/Footer.css */
+
+.stats-section {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  background-color: #f0f8ff;
+}
+
+.stats-left {
+  background-color: #006400;
+  color: white;
+  flex: 1;
+  padding: 40px 20px;
+  text-align: center;
+  min-width: 250px;
+}
+
+.stats-left h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.stats-left p {
+  font-size: 20px;
+  line-height: 1.4;
+  color: #ccc;
+}
+
+.stats-right {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex: 3;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+  background-color: #f0f8ff;
+  min-width: 250px;
+}
+
+.stat-box {
+  text-align: center;
+  margin: 20px;
+}
+
+.stat-box h2 {
+  font-size: 40px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.stat-box p {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.main-footer {
+  background-color: #fff;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #ddd;
+}
+
+.main-footer a {
+  color: blue;
+  text-decoration: underline;
+}
+
+/* volunteer and donate*/
+
+/* Common style for form pages */
+.volunteer-container,
+.donate-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+.volunteer-container form,
+.donate-container form {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+.volunteer-container h2,
+.donate-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.volunteer-container input,
+.donate-container input,
+.volunteer-container button,
+.donate-container button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.volunteer-container button,
+.donate-container button {
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.volunteer-container button:hover,
+.donate-container button:hover {
+  background-color: #218838;
+}
+
+/* admin */
+
+.admincontainer {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 128, 0, 0.1);
+}
+
+.admincontainer h2 {
+  color: #2e7d32;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.admincontainer h3 {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  color: #388e3c;
+  border-bottom: 2px solid #c8e6c9;
+  padding-bottom: 0.5rem;
+}
+
+.admincontainer p {
+  background-color: #f1f8e9;
+  padding: 0.8rem 1rem;
+  border: 1px solid #c5e1a5;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #4e4e4e;
+}
+
+@media (max-width: 768px) {
+  .admincontainer {
+    padding: 1rem;
+  }
+
+  .admincontainer h2 {
+    font-size: 1.5rem;
+  }
+
+  .admincontainer h3 {
+    font-size: 1.2rem;
+  }
+
+  .admincontainer p {
+    font-size: 0.95rem;
+  }
+}
+
