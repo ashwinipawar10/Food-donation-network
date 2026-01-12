@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Env files
+.env
+
+# React build
+client/build/
+
+# Logs
+logs/
+npm-debug.log*
+yarn-debug.log*
